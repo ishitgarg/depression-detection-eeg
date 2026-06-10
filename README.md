@@ -1,4 +1,4 @@
-# EEG-Based Depression Detection using Machine Learning and Deep Learning
+# Depression Detection using EEG Signals
 
 ## Overview
 
