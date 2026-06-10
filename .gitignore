@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+
+2025-11-28 05-52-53.mp4
+dataset.csv
+predict.csv
