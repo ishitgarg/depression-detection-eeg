@@ -4,8 +4,6 @@
 
 An EEG-based depression detection system that compares Support Vector Machine (SVM) and Convolutional Neural Network (CNN) models for classifying depression-related brain activity. The application includes data preprocessing, feature extraction, model training, performance evaluation, visualization, and prediction through a Tkinter-based graphical user interface.
 
----
-
 ## Features
 
 * EEG dataset upload through GUI
@@ -18,15 +16,15 @@ An EEG-based depression detection system that compares Support Vector Machine (S
 * Trained model saving and loading
 * User-friendly Tkinter-based desktop application
 
----
-
 ## Application Screenshots
 
 ### Main GUI Window
 
+![GUI Main Window](images/gui-main-window.png)
+
 ### Prediction Output
 
----
+![Prediction Output](images/prediction-output.png)
 
 ## Technology Stack
 
@@ -39,8 +37,6 @@ An EEG-based depression detection system that compares Support Vector Machine (S
 * Seaborn
 * Tkinter
 
----
-
 ## Project Workflow
 
 1. Upload EEG dataset
@@ -52,8 +48,6 @@ An EEG-based depression detection system that compares Support Vector Machine (S
 7. Visualize confusion matrices and metrics
 8. Predict depression status for new EEG samples
 
----
-
 ## Performance
 
 | Model | Accuracy | Precision | Recall | F1-Score |
@@ -63,15 +57,11 @@ An EEG-based depression detection system that compares Support Vector Machine (S
 
 The CNN model significantly outperformed the traditional SVM classifier, demonstrating the effectiveness of deep learning for EEG-based depression detection.
 
----
-
 ## Project Report
 
 A detailed technical report describing the methodology, CNN architecture, SVM implementation, evaluation metrics, and experimental results is included in the repository:
 
 * **EEG_Depression_Detection_Report.pdf**
-
----
 
 ## Author
 
